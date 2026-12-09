@@ -1,0 +1,710 @@
+/* GENERAL SETTINGS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f7f5;
+  color: #173747;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* MAIN DASHBOARD LAYOUT */
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 250px;
+  background: #073b5c;
+  color: white;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  font-size: 27px;
+  margin-bottom: 45px;
+}
+
+.logo span {
+  color: #20c5a1;
+}
+
+.menu-title {
+  color: #a9c4d0;
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebar nav a {
+  color: white;
+  padding: 14px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+  background: #079b83;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  color: #c5d9e1;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* MAIN CONTENT */
+.main-content {
+  flex: 1;
+  padding: 35px;
+  max-width: 1400px;
+}
+
+/* HEADER */
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.top-header h1 {
+  color: #073b5c;
+  font-size: 28px;
+  margin-bottom: 7px;
+}
+
+.top-header p {
+  color: #71838c;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+}
+
+.profile-icon {
+  width: 40px;
+  height: 40px;
+  background: #079b83;
+  color: white;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+/* BALANCE CARD */
+.balance-card {
+  background: linear-gradient(120deg, #073b5c, #079b83);
+  color: white;
+  padding: 35px;
+  border-radius: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+  box-shadow: 0 8px 20px rgba(7, 59, 92, 0.15);
+}
+
+.balance-card p {
+  color: #d8f3eb;
+  margin-bottom: 12px;
+}
+
+.balance-card h2 {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.balance-card span {
+  font-size: 13px;
+  color: #d8f3eb;
+}
+
+.balance-icon {
+  font-size: 45px;
+  width: 75px;
+  height: 75px;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+/* ACCOUNT SUMMARY */
+.account-summary {
+  margin-bottom: 35px;
+}
+
+.account-summary h2,
+.quick-actions h2,
+.recent-transactions h2 {
+  color: #073b5c;
+  margin-bottom: 20px;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.summary-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(7, 59, 92, 0.07);
+  border-top: 5px solid;
+}
+
+.deposit-card {
+  border-color: #079b83;
+}
+
+.withdrawal-card {
+  border-color: #e05252;
+}
+
+.transfer-card {
+  border-color: #1685bd;
+}
+
+.card-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-size: 23px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.deposit-card .card-icon {
+  background: #ddf5ee;
+  color: #079b83;
+}
+
+.withdrawal-card .card-icon {
+  background: #fde8e8;
+  color: #e05252;
+}
+
+.transfer-card .card-icon {
+  background: #e3f1fa;
+  color: #1685bd;
+}
+
+.summary-card h3 {
+  font-size: 15px;
+  color: #647985;
+  margin-bottom: 12px;
+}
+
+.summary-card p {
+  font-size: 23px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.deposit-card p {
+  color: #079b83;
+}
+
+.withdrawal-card p {
+  color: #e05252;
+}
+
+.transfer-card p {
+  color: #1685bd;
+}
+
+.summary-card span {
+  font-size: 13px;
+  color: #8999a0;
+}
+
+/* QUICK ACTIONS */
+.quick-actions {
+  margin-bottom: 35px;
+}
+
+.action-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.action-card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid #dcebe7;
+  transition: 0.3s;
+}
+
+.action-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 7px 18px rgba(7, 59, 92, 0.1);
+}
+
+.action-card span {
+  font-size: 25px;
+}
+
+.action-card h3 {
+  color: #073b5c;
+  margin: 12px 0 7px;
+}
+
+.action-card p {
+  color: #71838c;
+  font-size: 13px;
+}
+
+/* RECENT TRANSACTIONS */
+.recent-transactions {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(7, 59, 92, 0.06);
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.section-heading a {
+  color: #079b83;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.transaction-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 0;
+  border-top: 1px solid #edf2f0;
+}
+
+.transaction-row h3 {
+  color: #173747;
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.transaction-row p {
+  color: #8999a0;
+  font-size: 12px;
+}
+
+.positive {
+  color: #079b83;
+}
+
+.negative {
+  color: #e05252;
+}
+
+.transfer-amount {
+  color: #1685bd;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  color: #8999a0;
+  font-size: 13px;
+  margin-top: 35px;
+  padding: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+  .sidebar {
+    width: 200px;
+  }
+
+  .summary-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .logo {
+    margin-bottom: 20px;
+  }
+
+  .sidebar nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .sidebar nav a {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .sidebar-bottom {
+    display: none;
+  }
+
+  .main-content {
+    padding: 20px;
+  }
+
+  .top-header h1 {
+    font-size: 23px;
+  }
+
+  .balance-card {
+    padding: 23px;
+  }
+
+  .balance-card h2 {
+    font-size: 25px;
+  }
+
+  .balance-icon {
+    width: 55px;
+    height: 55px;
+    font-size: 30px;
+  }
+
+  .action-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-card p {
+    font-size: 21px;
+  }
+}
+
+/* =================================
+   TRANSFER PAGE
+================================= */
+
+.transfer-container {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  max-width: 750px;
+  box-shadow: 0 4px 15px rgba(7, 59, 92, 0.07);
+  margin-bottom: 30px;
+}
+
+.transfer-heading h2 {
+  color: #073b5c;
+  margin-bottom: 8px;
+}
+
+.transfer-heading p {
+  color: #71838c;
+  margin-bottom: 25px;
+}
+
+.transfer-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.transfer-form label {
+  color: #073b5c;
+  font-weight: bold;
+  font-size: 14px;
+  margin: 15px 0 8px;
+}
+
+.transfer-form input,
+.transfer-form textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #d5e5e0;
+  border-radius: 8px;
+  outline: none;
+  font-family: inherit;
+  font-size: 14px;
+  background: #f9fcfb;
+}
+
+.transfer-form input:focus,
+.transfer-form textarea:focus {
+  border-color: #079b83;
+  box-shadow: 0 0 0 3px rgba(7, 155, 131, 0.1);
+}
+
+.transfer-button {
+  margin-top: 25px;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(120deg, #073b5c, #079b83);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.transfer-button:hover {
+  opacity: 0.9;
+}
+
+.demo-note {
+  color: #71838c;
+  font-size: 12px;
+  text-align: center;
+  margin-top: 15px;
+}
+
+.transfer-info {
+  max-width: 750px;
+  margin-bottom: 30px;
+}
+
+.transfer-info h2 {
+  color: #073b5c;
+  margin-bottom: 15px;
+}
+
+.info-card {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  background: #ddf5ee;
+  padding: 18px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.info-card > span {
+  color: #079b83;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.info-card h3 {
+  color: #073b5c;
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.info-card p {
+  color: #607783;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* =================================
+   TRANSACTION PAGE
+================================= */
+
+.transaction-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.transaction-summary-card {
+  background: white;
+  padding: 22px;
+  border-radius: 13px;
+  border-bottom: 4px solid #079b83;
+  box-shadow: 0 4px 12px rgba(7, 59, 92, 0.06);
+}
+
+.transaction-summary-card h3 {
+  font-size: 14px;
+  color: #71838c;
+  margin-bottom: 12px;
+}
+
+.transaction-summary-card p {
+  font-size: 21px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.transaction-summary-card span {
+  font-size: 12px;
+  color: #8999a0;
+}
+
+.deposit-text {
+  color: #079b83;
+}
+
+.withdraw-text {
+  color: #e05252;
+}
+
+.transfer-text {
+  color: #1685bd;
+}
+
+.all-transactions {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 14px rgba(7, 59, 92, 0.06);
+}
+
+.transaction-page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.transaction-page-heading h2 {
+  color: #073b5c;
+  font-size: 21px;
+}
+
+.transaction-page-heading span {
+  background: #ddf5ee;
+  color: #079b83;
+  padding: 8px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.transaction-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.transaction-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 750px;
+}
+
+.transaction-table th {
+  background: #073b5c;
+  color: white;
+  text-align: left;
+  padding: 15px 12px;
+  font-size: 13px;
+}
+
+.transaction-table td {
+  padding: 15px 12px;
+  border-bottom: 1px solid #edf2f0;
+  color: #526b78;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.transaction-table tbody tr:hover {
+  background: #f0f8f6;
+}
+
+.type-badge,
+.status-badge {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.deposit-badge {
+  background: #ddf5ee;
+  color: #079b83;
+}
+
+.withdrawal-badge {
+  background: #fde8e8;
+  color: #d64040;
+}
+
+.transfer-badge {
+  background: #e3f1fa;
+  color: #1685bd;
+}
+
+.status-badge {
+  background: #ddf5ee;
+  color: #079b83;
+}
+.profile-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.logout {
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+#transfer-message {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #e09b32;
+  font-weight: 500;
+}
+
+.balance-card h3 i {
+  margin-right: 8px;
+  color: #079b83;
+  font-size: 20px;
+}
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 768px) {
+  .transaction-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .transfer-container {
+    padding: 20px;
+  }
+
+  .all-transactions {
+    padding: 15px;
+  }
+
+  .transaction-page-heading h2 {
+    font-size: 17px;
+  }
+}

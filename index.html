@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NovaBank - Dashboard</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <b>
+    <div class="dashboard">
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+        <h2 class="logo">Nova<span>Bank</span></h2>
+
+        <p class="menu-title">MAIN MENU</p>
+
+        <nav>
+          <a href="index.html" class="active">🏠 Dashboard</a>
+          <a href="transfer.html">💸 Transfer</a>
+          <a href="transactions.html">📋 Transactions</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <a href="#" class="logout">Logout</a>
+        </div>
+      </aside>
+
+      <!-- MAIN CONTENT -->
+      <main class="main-content">
+        <!-- HEADER -->
+        <header class="top-header">
+          <div>
+            <h1>Dashboard</h1>
+            <p>Welcome back, John!</p>
+          </div>
+
+          <div class="profile">
+            <img
+              src="images/john.jpg"
+              alt="John's profile picture"
+              class="profile-img"
+            />
+            <span>John</span>
+          </div>
+        </header>
+
+        <!-- BALANCE CARD -->
+        <section class="balance-card">
+          <div>
+            <p>Total Account Balance</p>
+            <h2>$250,000.00</h2>
+            <span>Account Number: 1000000001</span>
+          </div>
+
+          <div class="balance-icon">$</div>
+        </section>
+
+        <!-- ACCOUNT SUMMARY -->
+        <section class="account-summary">
+          <h2>Account Summary</h2>
+
+          <div class="summary-grid">
+            <div class="summary-card deposit-card">
+              <div class="card-icon">↓</div>
+              <h3>Total Deposits</h3>
+              <p>$500,000.00</p>
+              <span>10 deposits</span>
+            </div>
+
+            <div class="summary-card withdrawal-card">
+              <div class="card-icon">↑</div>
+              <h3>Total Withdrawals</h3>
+              <p>$300,000.00</p>
+              <span>10 withdrawals</span>
+            </div>
+
+            <div class="summary-card transfer-card">
+              <div class="card-icon">↗</div>
+              <h3>Total Transfers</h3>
+              <p>$200,000.00</p>
+              <span>10 transfers</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- QUICK ACTIONS -->
+        <section class="quick-actions">
+          <h2>Quick Actions</h2>
+
+          <div class="action-grid">
+            <a href="transfer.html" class="action-card">
+              <span>💸</span>
+              <h3>Send Money</h3>
+              <p>Transfer funds</p>
+            </a>
+
+            <a href="transactions.html" class="action-card">
+              <span>📋</span>
+              <h3>History</h3>
+              <p>View transactions</p>
+            </a>
+          </div>
+        </section>
+
+        <!-- RECENT TRANSACTIONS -->
+        <section class="recent-transactions">
+          <div class="section-heading">
+            <h2>Recent Transactions</h2>
+            <a href="transactions.html">View All</a>
+          </div>
+
+          <div class="transaction-row">
+            <div>
+              <h3>Cash Deposit</h3>
+              <p>01 Nov 2026</p>
+            </div>
+            <strong class="positive">+$50,000.00</strong>
+          </div>
+
+          <div class="transaction-row">
+            <div>
+              <h3>ATM Withdrawal</h3>
+              <p>11 Nov 2026</p>
+            </div>
+            <strong class="negative">-$30,000.00</strong>
+          </div>
+
+          <div class="transaction-row">
+            <div>
+              <h3>Transfer to Mary</h3>
+              <p>21 Nov 2026</p>
+            </div>
+            <strong class="transfer-amount">-$20,000.00</strong>
+          </div>
+        </section>
+
+        <footer>
+          <p>© 2026 NovaBank. All rights reserved.</p>
+        </footer>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
