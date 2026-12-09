@@ -1,0 +1,3 @@
+[build]
+  # The site's HTML, CSS, JS and images live in the novabank/ folder
+  publish = "novabank"
